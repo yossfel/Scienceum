@@ -1,0 +1,11 @@
+# Optional dependencies for the symbolic kernel (scienceum/symbolic.py).
+# The core parser, numeric kernel and visualizer need NONE of these -- they are
+# pure standard library. Install these only for symbolic algebra/calculus,
+# equation/ODE/PDE solving, numeric fallback, and plotting:
+#
+#     pip install -r requirements-symbolic.txt
+#
+sympy>=1.12        # symbolic engine: simplify, diff, integrate, solve, dsolve
+scipy>=1.10        # numeric root finding (nsolve, solve fallback)
+numpy>=1.23        # array backend for lambdify / plotting
+matplotlib>=3.6    # plot(...)

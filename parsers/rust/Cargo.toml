@@ -1,0 +1,28 @@
+[package]
+name = "scienceum"
+version = "0.1.0"
+edition = "2021"
+description = "A lazy, span-aware parser for SymPy-flavored mathematical notation (Rust port)."
+license = "MIT"
+
+[lib]
+name = "scienceum"
+path = "src/lib.rs"
+
+[[example]]
+name = "demo"
+path = "examples/demo.rs"
+
+[[example]]
+name = "kernel"
+path = "examples/kernel.rs"
+
+[[example]]
+name = "visualize"
+path = "examples/visualize.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
